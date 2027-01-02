@@ -4,6 +4,8 @@
 
 I build complete products with AI coding tools, from the problem to a tested build. Claude Code does most of the typing. I own the spec, catch where the AI is wrong, and prove the result with tests.
 
+🌐 **Portfolio:** [gauravyadav19.dev](https://gauravyadav19.dev), where you can chat with it and ask about my work
+
 ### Technologies I work with
 
 <div align="center">
